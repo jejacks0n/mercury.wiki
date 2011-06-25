@@ -3,25 +3,38 @@ This document is intended for developers looking to create their own integration
 ## Snippets ##
 Snippets are chunks of markup that can be inserted into a region. These are added by developers and are intended to provide more complex functionality that can be placed within content.  When inserting a snippet, a user is prompted to enter options.  Once the options are submitted, a preview of the snippet is rendered to the page.
 
-You can check this project for an example snippet written for Rails.
+You can check out the [example snippet written for Rails](https://github.com/jejacks0n/mercury/tree/master/app/views/mercury/snippets)
 
 It's worth noting that all of these urls are available in the configuration, so you may consider bundling your own configuration along with your server implementation.
 
 ### Listing Snippets ###
-When you open the Snippet Panel an Ajax request is made to the server (**'/mercury/panels/snippets'** by default) and it's expected to respond with a list of snippets.  This view provides a filterable list of snippets and snippet icons, that a user can then drag into regions.
+When you open the Snippet Panel an Ajax request is made to the server (`/mercury/panels/snippets` by default) and it's expected to respond with a list of snippets.  This view provides a filterable list of snippets and snippet icons, that a user can then drag into regions.
 
-To see what this markup should look like, check `/app/views/mercury/panels/snippets.html`
+To see what this markup should look like, check [the snippet view](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/panels/snippets.html)
 
 ### Options View ###
 Upon dragging a snippet icon into a region, an Ajax request is made to the server for the options form for the given snippet.  The default path for this is **'/mercury/snippets/:name/options'** with :name being replaced with the snippet name (eg. 'example').  The server is expected to respond with an options form that's associated with the given snippet.
 
-For an example of this view check `/app/views/mercury/snippets/example_options.html.erb`
+For an example of this view check the [example options](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example_options.html.erb)
 
 ### Snippet Preview ###
 Upon entering and submitting options for a snippet, a third Ajax request is made to the server for a preview of the snippet.    The default path is **'/mercury/snippets/:name/preview'**. This is used to populate the content within the snippet, and should provide as accurate of a representation as possible for the given snippet.
 
-For an example of this check `/app/views/mercury/snippets/example.html.erb`
+For an example of this check [this view](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example_options.html.erb)
 
 ## Images ##
+
+### Uploading Images on Drag & Drop ###
+When a user drags an image into regions types that support it (editable and markupable), the image is automatically uploaded to the server and inserted.  This section outlines what Mercury is expecting in the response.
+
+When an image is uploaded using Mercury a multipart form is built on the client and submitted via POST using Ajax.  The form submitted contains a single field named `image[image]` by default.  It's expected that any server would be treat this as an array, but you can change the name of this field in the configuration if for some reason this doesn't work for you.
+
+After successfully processing the image and writing it to disk, the server should respond with a JSON representation of the image.  This JSON should be constructed like the following example:
+
+    {"image":{"url":"/system/images/11/original/6a00df351e888f8834010535dc4b57970b-800wi.jpg?1309022763"}}
+
+The client side processes image.url from the JSON response to insert the image into the region.
+
+### Cropping and Resizing ###
 
 Incomplete spec..
