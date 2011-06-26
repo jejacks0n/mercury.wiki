@@ -27,13 +27,13 @@ For an example of this check [this view](https://github.com/jejacks0n/mercury/bl
 ### Uploading Images on Drag & Drop ###
 When a user drags an image into regions types that support it (editable and markupable), the image is automatically uploaded to the server and inserted.  This section outlines what Mercury is expecting in the response.
 
-When an image is uploaded using Mercury a multipart form is built on the client and submitted via POST using Ajax.  The form submitted contains a single field named `image[image]` by default.  It's expected that any server would be treat this as an array, but you can change the name of this field in the configuration if for some reason this doesn't work for you.
+When an image is uploaded using Mercury a multipart form is built on the client and submitted via POST using Ajax.  The form submitted contains a single field named `image[image]` by default.  It's expected that any server would treat this as an array, but you can change the name of this field in the configuration.
 
 After successfully processing the image and writing it to disk, the server should respond with a JSON representation of the image.  This JSON should be constructed like the following example:
 
     {"image":{"url":"/system/images/11/original/6a00df351e888f8834010535dc4b57970b-800wi.jpg?1309022763"}}
 
-The client side processes image.url from the JSON response to insert the image into the region.
+The client side processes image.url from the JSON response to insert the image into the region.  Any additional information will be disregarded.
 
 ### Cropping and Resizing ###
 
