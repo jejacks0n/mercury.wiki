@@ -1,0 +1,1 @@
+This page explains some details about common mercury events and other aspects.
