@@ -57,9 +57,6 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 
 </dl>
 
-
-## Actions ##
-
 Action events are used throughout Mercury, and tell the active region to do something.  Bold is an example of this so we'll use it for some our examples.
 
 When you click on the bold button, an action event is fired, and a few options are passed with the event.  The active region will execute the action if it supports it.  The options of an action event are comprised of an action command, and typically a value.
@@ -78,17 +75,6 @@ Actions are defined in a few different ways.  Default actions are defined in Mer
 
 All of this allows you to add toolbar buttons and based on the naming of the button you can define custom behaviors for it as well.
 
-Let's say we wanted to provide some basic markup, like a title, a paragraph tag, and a button.  You can add a new button (which you'll have to style of course) to the configuration:
-
-    titleAndContent: ['Basic Markup', 'Inserts a title, paragraph tag, and a button']
-
-Now, define a behavior for it in the behaviors section of the configuration:
-
-    titleAndContent: function(selection) {
-      var url = prompt('Enter the link for the button');
-      selection.replace('<h2>Title</h2><p>content</p><a href="' + url + '" class="button">button</a><hr/>');
-    }
-
-That's it.  Now you have a button that will insert a predefined set of markup, along with a user provided url.
+Check out the [Extending Mercury wiki page](https://github.com/jejacks0n/mercury/wiki/Extending-Mercury) for more information on how you can add your own behaviors, or overwrite existing ones.
 
 If you're more interested in how these aspects work, and want to know some of the more complex things that you can do with them please check the source.  Almost all aspects of Mercury regions were written using this command pattern.
