@@ -60,3 +60,35 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 
 ## Actions ##
 
+Action events are used throughout Mercury, and tell the active region to do something.  Bold is an example of this so we'll use it for some our examples.
+
+When you click on the bold button, an action event is fired, and a few options are passed with the event.  The active region will execute the action if it supports it.  The options of an action event are comprised of an action command, and typically a value.
+
+Options for a simple action like bold or italicize looks like the following:
+    
+    {action: 'bold'}
+
+But for more complex actions like setting the foreground color, it contains the action, **and** a value:
+
+    {action: "foreColor", value: "rgb(255, 0, 0)"}
+
+For actions to work they need to be implemented in the different regions.  For this document we'll cover the editable region type, but if you're interested in learning more you should check out the markupable region type because it implements some of the same actions, just in a different way.
+
+Actions are defined in a few different ways.  Default actions are defined in Mercury.Regions.Editable.actions.  These are the common ones that support all the existing toolbar buttons and modals, but you can define custom actions in the configuration.  These are considered behaviors, and this allows you to change or add all sorts of custom handling.  When an action event is fired, the editable region first checks for behaviors, then tries it's default actions, and will eventually fall through to the built in contentEditable commands.
+
+All of this allows you to add toolbar buttons and based on the naming of the button you can define custom behaviors for it as well.
+
+Let's say we wanted to provide some basic markup, like a title, a paragraph tag, and a button.  You can add a new button (which you'll have to style of course) to the configuration:
+
+    titleAndContent: ['Basic Markup', 'Inserts a title, paragraph tag, and a button']
+
+Now, define a behavior for it in the behaviors section of the configuration:
+
+    titleAndContent: function(selection) {
+      var url = prompt('Enter the link for the button');
+      selection.replace('<h2>Title</h2><p>content</p><a href="' + url + '" class="button">button</a><hr/>');
+    }
+
+That's it.  Now you have a button that will insert a predefined set of markup, along with a user provided url.
+
+If you're more interested in how these aspects work, and want to know some of the more complex things that you can do with them please check the source.  Almost all aspects of Mercury regions were written using this command pattern.
