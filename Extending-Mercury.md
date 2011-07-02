@@ -23,5 +23,3 @@ Define a behavior in the configuration:
     }
 
 Now when a user inserts a horizontal rule, they'll actually get the image tag.
-
-If you're more interested in how these aspects work, and want to know some of the more complex things that you can do with them please check the source.  Almost all aspects of Mercury regions were written using this command pattern.
