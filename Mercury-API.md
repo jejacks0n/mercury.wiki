@@ -9,7 +9,7 @@ All custom Mercury events (we'll refer to them as events) go through the `Mercur
 
 You can also bind to the top.document, and listen for `mercury:resize`, which will give you the same result but isn't as concise.
 
-**Note:** You can turn on debug mode in the configuration and all of the events will be logged (to console.debug), if you want to see each of the events and when they're fired.
+**Note:** You can turn on debug mode in the configuration and all of the events will be logged (to console.debug), if you want to see each of the events and when they're fired (a select few events are filtered from this to keep it from being spammy).
 
 ### Common Events ###
 <dl>
