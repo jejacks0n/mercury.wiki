@@ -31,7 +31,7 @@ When an image is uploaded using Mercury a multipart form is built on the client 
 
 After successfully processing the image and writing it to disk, the server should respond with a JSON representation of the image.  This JSON should be constructed like the following example:
 
-    {"image":{"url":"/system/images/11/original/6a00df351e888f8834010535dc4b57970b-800wi.jpg?1309022763"}}
+    {"image":{"url":"/system/images/1/original/imagename.jpg?1309022763"}}
 
 The client side processes image.url from the JSON response to insert the image into the region.  Any additional information will be disregarded.
 
