@@ -6,7 +6,7 @@ This page is broken into categories based on the browser engine and vendor.  Whe
 - Justification fails with an exception on the first line of a region if it isn't wrapped in an element.  Wrap the content in something before trying to justify.
 - When indenting, if there isn't a tag in the content the blockquote is placed outside of the region (directly preceding it) and raises an exception.  The blockquote is removed by Mercury.  Add at least a br tag for indenting to function.
 - Creating a region makes double clicking in textareas fail.  No fix - Bug: https://bugzilla.mozilla.org/show_bug.cgi?id=490367
-- Pressing enter in none div regions (a contentEditable element that isn't a div) results in some odd behavior.  Using non div elements is discouraged, and pressing enter in them is disabled.  No fix.
+- Pressing enter in non div regions (a contentEditable element that isn't a div) results in some odd behavior.  Using non div elements is discouraged, and pressing enter in them is disabled.  No fix.
 
 ## Webkit ##
 - When copying content all user defined styles are embedded into style attributes.  Mercury has a configuration for stripping these out, which is turned on by default.
