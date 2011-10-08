@@ -1,6 +1,6 @@
 There are libraries out there that I think are doing cool things.  I would like to support many of them, and this page provides information about how to include them in your own project, and how to use them.
 
-In general, since there's two ways to use Mercury, there's two ways to include supported libraries.  If you're using the mercury loader, just include it in your own javascript include tags.  If you're using the Sails stack you should just require it in your mercury.js file so we know it's being used.
+In general, since there's two ways to use Mercury, there's two ways to include supported libraries.  If you're using the mercury loader, just include it in your own javascript include tags.  If you're using the Rails stack you should just require it in your mercury.js file so we know it's being used.
 
 Your requires should look something like:
 
