@@ -19,7 +19,7 @@ This is a pretty simple scenario, and is simply to make sure the editor's loadin
 
 The last step in the scenario makes some assertions about the content that's loaded into the iframe.  This is also useful because there could be something that keeps this from happening (eg. a wild JavaScript error).
 
-Here's the step that I use to make that a little less painful, which just scopes any existing steps to the context to the main Mercury content frame.  It can go into a custom_web_steps.rb file or something similar, and can be used on all/most other steps by simply putting "in the content frame" at the end of them.
+Here's the step that I use to make that a little less painful, which just scopes any existing steps to the context of the main Mercury content frame.  It can go into a custom_web_steps.rb file or something similar, and can be used on all/most other steps by simply putting "in the content frame" at the end of them.
 
 <pre>
 # Scope step for the mercury content frame
