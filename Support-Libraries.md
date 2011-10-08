@@ -14,4 +14,6 @@ Your requires should look something like:
 ## History.js
 https://github.com/balupton/History.js
 
-I've bundled a version of the native adapter currently, but you can use whichever one you want, just require it in mercury.js if you're using the Rails stack, or include it in your html if you're using the mercury loader.
+You might want to have all sorts of cool ajax loading, transitions, and because of that you may need history support on your site.  The history.js project is pretty awesome, so we encourage you to use it.  We've integrated it into Mercury so it's pretty easy to drop in and have it work.
+
+There's a bundled version of the native adapter currently, but you can use whichever one you want, just require it in mercury.js if you're using the Rails stack, or include it in your html if you're using the mercury loader.
