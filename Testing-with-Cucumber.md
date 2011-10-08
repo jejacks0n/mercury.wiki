@@ -27,3 +27,12 @@ When /^(.*) in the content frame$/ do |step|
   page.driver.within_frame('mercury_iframe') { When step }
 end
 </pre>
+
+You'll also notice that I'm using "within the toolbar" on several of those steps as well.  Here's the selector for that as well, which just needs to go into your selectors.
+
+<pre>
+when 'the toolbar'
+  '.mercury-toolbar-container'
+</pre>
+
+If you're looking for more selectors and steps, you can checkout what's already in the Mercury project.
