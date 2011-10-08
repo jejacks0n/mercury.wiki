@@ -75,6 +75,6 @@ Actions are defined in a few different ways.  Default actions are defined in Mer
 
 All of this allows you to add toolbar buttons and based on the naming of the button you can define custom behaviors for it as well.
 
-Check out the [Extending Mercury wiki page](https://github.com/jejacks0n/mercury/wiki/Extending-Mercury) for more information on how you can add your own behaviors, or overwrite existing ones.
+Check out [[Extending Mercury]] for more information on how you can add your own behaviors, or overwrite existing ones.
 
 If you're more interested in how these aspects work, and want to know some of the more complex things that you can do with them please check the source.  Almost all aspects of Mercury regions were written using this command pattern.
