@@ -77,5 +77,5 @@ Alternatively, and perhaps more simply, in javascript just put the following aft
 
 ## Writing / Using Plugins
 
-.. added shortly ..
+The project includes a simple plugin that will serialize the data for save as XML instead of JSON, or form data.  This is provided as a simple example of how you can start, and only uses coffeescript in it's examples.  You can check out the [example plugin source](https://github.com/jejacks0n/mercury/tree/master/vendor/assets/javascripts/mercury/plugins/save_as_xml) as a simple tutorial.
 
