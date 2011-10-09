@@ -1,6 +1,6 @@
 This page explains the different ways that you can customize Mercury for your specific needs.  One of the easiest ways is to add your own toolbar buttons to expose additional functionality, which you can do directly from the configuration.
 
-## Adding Actions (Buttons and Behaviors) ##
+## Adding Actions (Buttons and Behaviors)
 Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the toolbar configuration (inside the MercurySetup.config.toolbars.editable):
 
     titleAndContent: ['Simple Markup', 'Inserts a title, paragraph tag, and a button']
@@ -38,7 +38,7 @@ Define a behavior in the configuration:
 Now when a user inserts a horizontal rule, they'll actually get the image tag.
 
 
-## Changing Functionality ##
+## Changing Functionality
 If you want to change the functionality of Mercury, you'll have to dive into the source a bit more.  But let's say you wanted to change how the PageEditor saves content (to make it use PUT instead of POST).  You can configure a lot of this in the configuration, but if that falls short for your needs, you have a few options.  If you want to work in coffeescript you're welcome to define a new file `/assets/mercury/custom_page_editor.js.coffee` and put something like the following:
 
     class CustomPageEditor extends PageEditor
@@ -74,3 +74,8 @@ Alternatively, and perhaps more simply, in javascript just put the following aft
           error: function() { alert("Mercury was unable to save.") }
       });
     };
+
+## Writing / Using Plugins
+
+.. added shortly ..
+
