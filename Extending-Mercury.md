@@ -1,18 +1,31 @@
-This page explains the different ways that you can customize Mercury for your specific needs.  One of the easiest ways is to add your own toolbar buttons, which you can do directly from the configuration.
+This page explains the different ways that you can customize Mercury for your specific needs.  One of the easiest ways is to add your own toolbar buttons to expose additional functionality, which you can do directly from the configuration.
 
 ## Adding Actions (Buttons and Behaviors) ##
-Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the configuration:
+Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the toolbar configuration (inside the MercurySetup.config.toolbars.editable):
 
     titleAndContent: ['Simple Markup', 'Inserts a title, paragraph tag, and a button']
 
-Now, define a behavior for it in the behaviors section of the configuration:
+Now, define a behavior for it in the behaviors section of the configuration (MercurySetup.config.behaviors):
 
     titleAndContent: function(selection) {
       var url = prompt('Enter the link for the button');
-      selection.replace('<h2>Title</h2><p>content</p><a href="' + url + '" class="button">button</a><hr/>');
+      selection.replace('<div><h2>Title</h2><p>content</p><a href="' + url + '" class="button">button</a><hr/></div>');
     }
 
-That's it.  Now you have a button that will insert a predefined set of markup, along with a user provided url.
+That's it.  Now you have a button that will insert a predefined set of markup, along with a user provided url.  You can also style this button using your own methods, or by putting them inside the mercury_overrides.css.  Here's some example CSS for a `primary` and `editable` button:
+
+<pre>
+.mercury-primary-toolbar .mercury-inspector-button em,
+.mercury-expander-button[data-button="inspector"] em {
+  background-image: url(/assets/mercury/toolbar/primary/inspectorpanel.png);
+}
+.mercury-editable-toolbar .mercury-titleAndContent-button {
+  background: url(/assets/mercury/toolbar/editable/title_and_content.png) no-repeat 0 0;
+}
+.mercury-editable-toolbar .mercury-titleAndContent-button.active {
+  background-position: 0 -18px;
+}
+</pre>
 
 To change existing functionality you can follow a very similar pattern.  Let's say you want to insert an image instead of an HR tag when a user clicks the Insert HR button.  Because behaviors are used before the default actions defined in Mercury.Regions.Editable.actions you can override existing behavior, which you can check for all the default actions.
 
