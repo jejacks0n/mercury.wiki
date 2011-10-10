@@ -35,4 +35,4 @@ when 'the toolbar'
   '.mercury-toolbar-container'
 </pre>
 
-If you're looking for more selectors and steps, you can checkout what's already in the Mercury project.
+If you're looking for more selectors and steps, you can checkout [what's already in the project](https://github.com/jejacks0n/mercury/tree/master/features) -- many of the steps, selector helpers, and content helpers will get you to a pretty good starting point.
