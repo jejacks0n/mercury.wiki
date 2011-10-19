@@ -20,3 +20,4 @@ Because of these considerable differences in how the browsers have implemented c
 
 ## Safari ##
 - When calling focus on a region the entire contents of the region are selected.  We've worked around this, but there are times when focus isn't fully given back to the region, and a manual click is required.
+- File uploading doesn't work because safari hasn't yet implemented the FileReader.  Read [this issue](https://github.com/jejacks0n/mercury/issues/37) for more detailed information about why.
