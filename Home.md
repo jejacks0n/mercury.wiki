@@ -8,3 +8,4 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 - [[Extending Mercury]]<br/>Want to add your own toolbar buttons and behaviors?  Want to change existing functionality, or add your own custom region type?
 - [[Testing with Cucumber]]<br/>A quick intro for how to use Cucumber to test Mercury (with a scoping step for the content frame).
 - [[Support Libraries]]<br/>There are some cool libraries out there, and here are some we've integrated with that you might think are cool too.
+- [[Dependency Libraires]]<br/>Mercury has a few dependencies, and here's that list with links to their project pages.
