@@ -66,7 +66,7 @@ Now if you had a button named `foo` your function will be called when it's loade
 
     foo: ['Foo', 'Foo', { modal: '/mercury/modals/link.html' }]
 
-It should also be noted, that to override existing functionality, you would have to include a script after the Mercury scripts that defines whatever method you want to change.  So, for instance, if you wanted to change how the insertLink modal functions, you could either do it after the mercury:ready event, or in a script that's included after the Mercury script (changing the predefined packages for the loader, or adding one into the mercury template if you're using Rails.)
+**Note** To override existing functionality, you will have to include a script after the Mercury scripts that defines whatever method you want to change.  For instance, if you wanted to change how the insertLink modal works, you can define a `Mercury.modalHandlers.insertLink` function after the mercury:ready event, or in a script that's included after the Mercury script has loaded (changing the predefined packages for the loader, or adding one into the mercury template if you're using Rails.)
 
 
 ## Changing Functionality
