@@ -14,18 +14,16 @@ Now, define a behavior for it in the behaviors section of the configuration (Mer
 
 That's it.  Now you have a button that will insert a predefined set of markup, along with a user provided url.  You can also style this button using your own methods, or by putting them inside the mercury_overrides.css.  Here's some example CSS for a `primary` and `editable` button:
 
-<pre>
-.mercury-primary-toolbar .mercury-inspector-button em,
-.mercury-expander-button[data-button="inspector"] em {
-  background-image: url(/assets/mercury/toolbar/primary/inspectorpanel.png);
-}
-.mercury-editable-toolbar .mercury-titleAndContent-button {
-  background: url(/assets/mercury/toolbar/editable/title_and_content.png) no-repeat 0 0;
-}
-.mercury-editable-toolbar .mercury-titleAndContent-button.active {
-  background-position: 0 -18px;
-}
-</pre>
+    .mercury-primary-toolbar .mercury-inspector-button em,
+    .mercury-expander-button[data-button="inspector"] em {
+      background-image: url(/assets/mercury/toolbar/primary/inspectorpanel.png);
+    }
+    .mercury-editable-toolbar .mercury-titleAndContent-button {
+      background: url(/assets/mercury/toolbar/editable/title_and_content.png) no-repeat 0 0;
+    }
+    .mercury-editable-toolbar .mercury-titleAndContent-button.active {
+      background-position: 0 -18px;
+    }
 
 To change existing functionality you can follow a very similar pattern.  Let's say you want to insert an image instead of an HR tag when a user clicks the Insert HR button.  Because behaviors are used before the default actions defined in Mercury.Regions.Editable.actions you can override existing behavior, which you can check for all the default actions.
 
@@ -37,6 +35,37 @@ Define a behavior in the configuration:
 
 Now when a user inserts a horizontal rule, they'll actually get the image tag.
 
+### Modals, Panels, etc.
+Modals and dialogs have the concept of a handler function.  An example of setting the handler function can be seen in the configuration.
+
+    Mercury.modal('/mercury/modals/htmleditor.html', { title: 'HTML Editor', fullHeight: true, handler: 'htmlEditor' });
+
+Note the handler function is 'htmlEditor' in this example. If that method is found in `Mercury.modalHandlers` it'll be called while the modal, panel or whatever is being opened.  The alternative is for buttons in the toolbar.  In these cases the "name" of the button will be used.
+
+    insertLink: ['Link', 'Insert Link', { modal: '/mercury/modals/link.html', regions: ['editable', 'markupable'] }]
+
+In the above case, the handler function would be `insertLink`.
+
+- `Mercury.dialogHandlers` contains the methods for when selects, palettes, and panels are loaded.
+- `Mercury.modalHandlers` contains the methods for when modal windows are loaded (the one's that come down from the top and are centered).
+- `Mercury.lightviewHandlers` contains the methods for lightviews (the ones that are black and in the center of the window -- the about dialog for instance)
+
+There's basically two ways to mix in your own handlers.  The first is to define a method after mercury has loaded:
+
+    jQuery(window).bind('mercury:ready', function() {
+      Mercury.modalHandlers.foo = function() { alert('foo') };
+    });
+
+And the second is to define a method inside your configuration:
+
+    modalHandlers: {
+      foo: function() { alert('foo') }
+    }
+
+Now if you had a button named `foo` your function will be called when it's loaded.
+
+    foo: ['Foo', 'Foo', { modal: '/mercury/modals/link.html' }]
+
 
 ## Changing Functionality
 If you want to change the functionality of Mercury, you'll have to dive into the source a bit more.  But let's say you wanted to change how the PageEditor saves content (to make it use PUT instead of POST).  You can configure a lot of this in the configuration, but if that falls short for your needs, you have a few options.  If you want to work in coffeescript you're welcome to define a new file `/assets/mercury/custom_page_editor.js.coffee` and put something like the following:
@@ -46,18 +75,18 @@ If you want to change the functionality of Mercury, you'll have to dive into the
       constructor: ->
         super
 
-      save: ->
-        data = @serialize()
-        Mercury.log('saving', data)
-        data = jQuery.toJSON(data) unless @options.saveStyle == 'form'
-        jQuery.ajax '/contents', {
-          type: 'POST'
-          data: {_method: 'PUT', content: data}
-          success: =>
-            Mercury.changes = false
-          error: =>
-            alert("Mercury was unable to save.")
-        }
+        save: ->
+          data = @serialize()
+          Mercury.log('saving', data)
+          data = jQuery.toJSON(data) unless @options.saveStyle == 'form'
+          jQuery.ajax '/contents', {
+            type: 'POST'
+            data: {_method: 'PUT', content: data}
+            success: =>
+              Mercury.changes = false
+            error: =>
+              alert("Mercury was unable to save.")
+          }
 
 Instead of instantiating Mercury.PageEditor, you can instantiate Mercury.CustomPageEditor and saving will be an update action instead of a create action.
 
@@ -68,12 +97,13 @@ Alternatively, and perhaps more simply, in javascript just put the following aft
       Mercury.log('saving', data);
       var data = jQuery.toJSON(data);
       jQuery.ajax('/contents', {
-          type: 'POST',
-          data: {_method: 'PUT', content: data},
-          success: function() { Mercury.changes = false },
-          error: function() { alert("Mercury was unable to save.") }
+        type: 'POST',
+        data: {_method: 'PUT', content: data},
+        success: function() { Mercury.changes = false },
+        error: function() { alert("Mercury was unable to save.") }
       });
     };
+
 
 ## Writing / Using Plugins
 
