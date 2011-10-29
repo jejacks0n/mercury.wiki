@@ -40,7 +40,7 @@ Modals and dialogs have the concept of a handler function.  An example of settin
 
     Mercury.modal('/mercury/modals/htmleditor.html', { title: 'HTML Editor', fullHeight: true, handler: 'htmlEditor' });
 
-Note the handler function is 'htmlEditor' in this example. If that method is found in `Mercury.modalHandlers` it'll be called while the modal, panel or whatever is being opened.  The alternative is for buttons in the toolbar.  In these cases the "name" of the button will be used.
+Note: the handler function is 'htmlEditor' in this example. If that method is found in `Mercury.modalHandlers` it'll be called while the modal, panel or whatever is being opened.  The alternative is for buttons in the toolbar.  In these cases the "name" of the button will be used.
 
     insertLink: ['Link', 'Insert Link', { modal: '/mercury/modals/link.html', regions: ['editable', 'markupable'] }]
 
