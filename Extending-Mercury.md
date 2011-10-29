@@ -40,7 +40,7 @@ Modals and dialogs have the concept of a handler function.  An example of settin
 
     Mercury.modal('/mercury/modals/htmleditor.html', { title: 'HTML Editor', fullHeight: true, handler: 'htmlEditor' });
 
-Note: the handler function is 'htmlEditor' in this example. If that method is found in `Mercury.modalHandlers` it'll be called while the modal, panel or whatever is being opened.  The alternative is for buttons in the toolbar.  In these cases the "name" of the button will be used.
+Note that the handler function is 'htmlEditor' in this example. If that method is found in `Mercury.modalHandlers` it'll be called while the modal, panel or whatever is being opened.  The alternative is for buttons in the toolbar.  In these cases the "name" of the button will be used.
 
     insertLink: ['Link', 'Insert Link', { modal: '/mercury/modals/link.html', regions: ['editable', 'markupable'] }]
 
@@ -66,7 +66,7 @@ Now if you had a button named `foo` your function will be called when it's loade
 
     foo: ['Foo', 'Foo', { modal: '/mercury/modals/link.html' }]
 
-**Note** To override existing functionality, you will have to include a script after the Mercury scripts that defines whatever method you want to change.  For instance, if you wanted to change how the insertLink modal works, you can define a `Mercury.modalHandlers.insertLink` function after the mercury:ready event, or in a script that's included after the Mercury script has loaded (changing the predefined packages for the loader, or adding one into the mercury template if you're using Rails.)
+**Note**: To override existing functionality, you will have to include a script after the Mercury scripts that defines whatever method you want to change.  For instance, if you wanted to change how the insertLink modal works, you can define a `Mercury.modalHandlers.insertLink` function after the mercury:ready event, or in a script that's included after the Mercury script has loaded (changing the predefined packages for the loader, or adding one into the mercury template if you're using Rails.)
 
 
 ## Changing Functionality
