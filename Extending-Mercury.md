@@ -66,6 +66,8 @@ Now if you had a button named `foo` your function will be called when it's loade
 
     foo: ['Foo', 'Foo', { modal: '/mercury/modals/link.html' }]
 
+It should also be noted, that to override existing functionality, you would have to include a script after the Mercury scripts that defines whatever method you want to change.  So, for instance, if you wanted to change how the insertLink modal functions, you could either do it after the mercury:ready event, or in a script that's included after the Mercury script (changing the predefined packages for the loader, or adding one into the mercury template if you're using Rails.)
+
 
 ## Changing Functionality
 If you want to change the functionality of Mercury, you'll have to dive into the source a bit more.  But let's say you wanted to change how the PageEditor saves content (to make it use PUT instead of POST).  You can configure a lot of this in the configuration, but if that falls short for your needs, you have a few options.  If you want to work in coffeescript you're welcome to define a new file `/assets/mercury/custom_page_editor.js.coffee` and put something like the following:
