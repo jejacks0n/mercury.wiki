@@ -2,7 +2,7 @@ There's several inconsistencies between the supported browsers and how they've i
 
 This page is broken into categories based on the browser engine and vendor.  When we use the term Mozilla we mean the Gecko rendering engine, because they're more or less synonymous.  Chrome and Safari share the same rendering engine (webkit), but because of the variants of Javascript engines (V8 vs. Nitro) there seems to be a divergence with how each handles some aspects of contentEditable elements.  This page groups them into Webkit because some behaviors are shared, and calls out the different behaviors when applicable.  We refer to contentEditable elements as regions to simplify the terminology.
 
-Because of these considerable differences in how the browsers have implemented contentEditable features, it's generally recommended to use a single browser vender while editing pages of a given project.
+Because of these considerable differences in how the browsers have implemented contentEditable features, it's generally recommended to use a single browser vendor while editing pages of a given project.
 
 ## Mozilla ##
 - Justification fails with an exception on the first line of a region if it isn't wrapped in an element.  Wrap the content in something before trying to justify.
