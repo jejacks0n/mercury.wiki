@@ -10,4 +10,4 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 - [[Support Libraries]]<br/>There are some cool libraries out there, and here are some we've integrated with that you might think are cool too.
 - [[Dependency Libraires]]<br/>Mercury has a few dependencies, and here's that list with links to their project pages.
 - [[Using Mercury without Rails]]<br/>Not using Rails?  Mercury can be used without Rails, and here's a good place to get started.
-- [[Localization Translations (I18n)]]<br/>Need internationalization?  Maybe internationalisation?  Read more about Mercury's localization features here.
+- [[Localization & Translations (I18n)]]<br/>Need internationalization?  Maybe internationalisation?  Read more about Mercury's localization features here.
