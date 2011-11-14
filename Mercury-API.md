@@ -13,6 +13,12 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 
 ### Common Events ###
 <dl>
+<dt>loaded</dt>
+<dd>Fired directly after all Mercury js files have loaded.  It can be used to tie into Mercury before anything is instantiated.</dd>
+
+<dt>ready</dt>
+<dd>This event is fired when Mercury has finished initializing the PageEditor.  This means that everything has been loaded and initialized.</dd>
+
 <dt>initialize:frame</dt>
 <dd>This can be fired after the document loads to tell Mercury that it's ready to be worked on, and is the only event that you're encouraged to fire.  Mercury uses an iframe to display the original document (the one that's being edited).  This is to keep Mercury from impacting your pages as much as possible, and allows some nicer focus/blur handling.  On pages that may have slow loading scripts or images, it's good to fire this event as soon as the dom is ready -- with the caveat that if you're dynamically loading elements that contain regions you may want to wait until all of that is done before firing this.</dd>
 
@@ -51,6 +57,12 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 
 <dt>mode</dt>
 <dd>Modes are just states, and are used to put Mercury into a specific mode -- preview mode for instance.  This event is fired when you click on the preview button and the mode is passed as a string in the options.</dd>
+
+<dt>saved</dt>
+<dd>After a successful save, the save event is triggered.</dd>
+
+<dt>button</dt>
+<dd>There are times when you may want to simulate that a button was pressed (for instance to open a modal or panel without having to know about what's configured for it).  You can do so by triggering this event and providing the name of the action (aka configuration name): `{action: 'insertMedia'}`</dd>
 
 <dt>action</dt>
 <dd>Actions are the core of interacting with the different region types.  Each region implements it's own actions, and this is broken into it's own category below.</dd>
