@@ -3,7 +3,7 @@ This page contains more detailed information about Mercury events, when they're 
 ## Events ##
 All custom Mercury events (we'll refer to them as events) go through the `Mercury.trigger` method, which is essentially just a wrapper around jQuery's trigger method.  It prepends `mercury:` to the event name, and fires all of these events on **top.document**.  It's important to understand that all events are in the top window, should you be using the PageEditor.  To listen to an event you can use the `Mercury.bind` method, in which case it might look like the following:
 
-    Mercury.bind('resize', function(event) {
+    Mercury.on('resize', function(event) {
       // you can do whatever here
     });
 
