@@ -62,7 +62,11 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 <dd>After a successful save, the save event is triggered.</dd>
 
 <dt>button</dt>
-<dd>There are times when you may want to simulate that a button was pressed (for instance to open a modal or panel without having to know about what's configured for it).  You can do so by triggering this event and providing the name of the action (aka configuration name): `{action: 'insertMedia'}`</dd>
+<dd>There are times when you may want to simulate that a button was pressed (for instance to open a modal or panel without having to know about what's configured for it).  You can do so by triggering this event and providing the name of the action (aka configuration name) like:<br/><br/>
+<pre>
+{action: 'insertMedia'}
+</pre>
+</dd>
 
 <dt>action</dt>
 <dd>Actions are the core of interacting with the different region types.  Each region implements it's own actions, and this is broken into it's own category below.</dd>
