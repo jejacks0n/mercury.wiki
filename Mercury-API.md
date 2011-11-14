@@ -13,14 +13,14 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 
 ### Common Events ###
 <dl>
+<dt>initialize:frame</dt>
+<dd>This can be fired after the document loads to tell Mercury that it's ready to be worked on, and is the only event that you're encouraged to fire.  Mercury uses an iframe to display the original document (the one that's being edited).  This is to keep Mercury from impacting your pages as much as possible, and allows some nicer focus/blur handling.  On pages that may have slow loading scripts or images, it's good to fire this event as soon as the dom is ready -- with the caveat that if you're dynamically loading elements that contain regions you may want to wait until all of that is done before firing this.</dd>
+
 <dt>loaded</dt>
 <dd>Fired directly after all Mercury js files have loaded.  It can be used to tie into Mercury before anything is instantiated.</dd>
 
 <dt>ready</dt>
 <dd>This event is fired when Mercury has finished initializing the PageEditor.  This means that everything has been loaded and initialized.</dd>
-
-<dt>initialize:frame</dt>
-<dd>This can be fired after the document loads to tell Mercury that it's ready to be worked on, and is the only event that you're encouraged to fire.  Mercury uses an iframe to display the original document (the one that's being edited).  This is to keep Mercury from impacting your pages as much as possible, and allows some nicer focus/blur handling.  On pages that may have slow loading scripts or images, it's good to fire this event as soon as the dom is ready -- with the caveat that if you're dynamically loading elements that contain regions you may want to wait until all of that is done before firing this.</dd>
 
 <dt>focus:window</dt>
 <dd>Takes focus away from the iframe.  This is used primarily for things like modals windows.</dd>
