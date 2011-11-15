@@ -42,7 +42,7 @@ Here's a locale line that would match the previous example:
 
 If you need to do your own translation logic for some reason, use `Mercury.locale()` to get the translation object. This object contains a `top` and `sub` property. `sub` should be checked first as it represents the regional dialect that has been selected, then the `top` -- which represents the primary language.
 
-## Replacing Strings in HTML
+## HTML String Replacement
 
 To keep translation code / variations to a minimum we've taken the approach of finding strings in the html and replacing them if a translation was found.  This isn't the most performant way we could've done it, but it's the least intrusive and easiest to manage on a quickly moving project, so keep this in mind -- it should be used sparingly if you care about performance.
 
