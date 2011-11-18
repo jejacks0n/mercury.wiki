@@ -29,11 +29,13 @@ When a user drags an image into regions types that support it (editable and mark
 
 When an image is uploaded using Mercury a multipart form is built on the client and submitted via POST using Ajax.  The form submitted contains a single field named `image[image]` by default.  It's expected that any server would treat this as an array, but you can change the name of this field in the configuration.
 
-After successfully processing the image and writing it to disk, the server should respond with a JSON representation of the image.  This JSON should be constructed like the following example:
+After successfully processing the image and writing it to disk, the server should respond with a JSON representation of the image.  This JSON should be constructed like one of the following examples:
 
     {"image":{"url":"/system/images/1/original/imagename.jpg?1309022763"}}
+    {"url":"/system/images/1/original/imagename.jpg?1309022763"}
 
-The client side processes image.url from the JSON response to insert the image into the region.  Any additional information will be disregarded.
+The client side processes `url` or `image.url` from the JSON response and uses that to insert the image into the region.  Any additional information will be disregarded.
+
 
 ### Cropping and Resizing ###
 
