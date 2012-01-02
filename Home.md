@@ -9,5 +9,6 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 - [[Testing with Cucumber]]<br/>A quick intro for how to use Cucumber to test Mercury (with a scoping step for the content frame).
 - [[Support Libraries]]<br/>There are some cool libraries out there, and here are some we've integrated with that you might think are cool too.
 - [[Dependency Libraires]]<br/>Mercury has a few dependencies, and here's that list with links to their project pages.
+- [[Rails Integration Techniques]]<br/>Want to try out other methods of integration with your Rails app?  This article covers that.
 - [[Using Mercury without Rails]]<br/>Not using Rails?  Mercury can be used without Rails, and here's a good place to get started.
 - [[Localization & Translations]]<br/>Need internationalization?  Maybe internationalisation?  Read more about Mercury's localization features here.
