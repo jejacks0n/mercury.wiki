@@ -15,12 +15,12 @@ To see what this markup should look like, check [the snippet view](https://githu
 ### Options View ###
 Upon dragging a snippet icon into a region, an Ajax request is made to the server for the options form for the given snippet.  The default path for this is `/mercury/snippets/:name/options` -- :name will be replaced with the snippet name (eg. 'example').  The server is expected to respond with an options form that's associated with the given snippet.
 
-For an example of this view check the [example options](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example_options.html.erb)
+For an example of this view check the [example options](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example/options.html.erb)
 
 ### Snippet Preview ###
 Upon entering and submitting options for a snippet, a third Ajax request is made to the server for a preview of the snippet.    The default path is `/mercury/snippets/:name/preview`. This is used to populate the content within the snippet, and should provide as accurate of a representation as possible for the given snippet.
 
-For an example of this check [this view](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example_options.html.erb)
+For an example of this check [this view](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example/preview.html.erb)
 
 ## Images ##
 
