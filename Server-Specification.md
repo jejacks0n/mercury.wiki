@@ -1,5 +1,12 @@
 This document is intended for developers looking to create their own integration with various servers, frameworks, and languages. It outlines and details the features necessary for backend integration of Mercury, and is broken into two categories. The first category outlines the aspects for Snippets, and the second outlines the features required for Image processing (uploading, resizing, cropping etc).
 
+## Saving ##
+Saving is done using the Mercury.saveURL.  This will default to whatever the url is that you're editing, but can be changed in several ways.  Primarily though, setting Mercury.saveURL before saving will work.
+
+An Ajax request is made to that url with the POST method by default, and the server is expected to respond with a 200 on success, and any other failure status code on failure (eg, 404, 500).  The response can contain any valid JSON, and can be blank if you don't have any need for it -- this is there in case you want to customize it with error messages etc.
+
+Much of this can be customized based on your server needs, but it's primarily done following the REST pattern.
+
 ## Snippets ##
 Snippets are chunks of markup that can be inserted into a region. These are added by developers and are intended to provide more complex functionality that can be placed within content.  When inserting a snippet, a user is prompted to enter options.  Once the options are submitted, a preview of the snippet is rendered to the page.
 
