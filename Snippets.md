@@ -11,7 +11,7 @@ Snippets are chunks of markup that can be inserted into a region. These are adde
 
 It's worth noting that all of these urls are customizable in `mercury.js` so you may consider bundling your own configuration and databases along with your server implementation.
 
-### Storing the snippets to you database ###
+### Storing the snippets to your database ###
 
 * Mercury doesn't render the snippets before saving because it sends your custom fields in the save request. Make sure you save your content & snippets to your database. A good way is to serialize the snippet database field so that you get exact the same hash when loading your snippets to the region.
 
