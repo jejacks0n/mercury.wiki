@@ -13,18 +13,18 @@ It's worth noting that all of these urls are customizable in `mercury.js` so you
 
 ### Storing the snippets to you database ###
 
-* Mercury doesn't render the snippets before saving because it sends your custom fields in the save request in `params['content'][0]['snippets'][0]['options']`.
+* Mercury doesn't render the snippets before saving because it sends your custom fields in the save request. Make sure you save your content & snippets to your database. A good way is to serialize the snippet database field so that you get exact the same hash when loading your snippets to the region.
 
 ### Rendering the snippets on to the page
 
 Mercury doesn't render the snippets as content so you have to render them yourself and replace `[snippet_32/1]` (id and version) with the correct html code.
 There two steps needed here:
 
-* replacing the `[snippet_32/1]` tag with the correct snippet view and parsing the view with the correct snippet options (you got the options in your database)
+* Replacing the `[snippet_32/1]` tag with the correct snippet view and parsing the view with the correct snippet options (you got the options in your database)
 
 You can parse with Nokogiri or you can choose to do it the easy way with Javascript. The problem with Javascript is that you can see your snippets load. 
 
-* loading snippet options into Mercury with javascript
+* Loading snippet options into Mercury with javascript
 ``` javascript ```
 jQuery(window).bind('mercury:ready', function() {
         Mercury.Snippet.load({
@@ -32,7 +32,7 @@ jQuery(window).bind('mercury:ready', function() {
         });
 });
 ```
-After loading your snippets this way Mercury can edit existing snippets. It has to now the options!
+After loading your snippets this way Mercury can edit existing snippets.
 
 
 ## General information ##
