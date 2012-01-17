@@ -13,7 +13,7 @@ It's worth noting that all of these urls are customizable in `mercury.js` so you
 
 ### Storing the snippets to your database ###
 
-* Mercury doesn't render the snippets before saving because it sends your custom fields in the save request. Make sure you save your content & snippets to your database. A good way is to serialize the snippet database field so that you get exact the same hash when loading your snippets to the region.
+* Mercury doesn't render the snippets before saving. Make sure you save your snippets along with your content to a database. A good way is to serialize the snippet database field so that you get exact the same hash when loading your snippets to the region.
 
 ### Rendering the snippets on to the page
 
