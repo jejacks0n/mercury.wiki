@@ -12,3 +12,4 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 - [[Rails Integration Techniques]]<br/>Want to try out other methods of integration with your Rails app?  This article covers that.
 - [[Using Mercury without Rails]]<br/>Not using Rails?  Mercury can be used without Rails, and here's a good place to get started.
 - [[Localization & Translations]]<br/>Need internationalization?  Maybe internationalisation?  Read more about Mercury's localization features here.
+- [[Snippets]]<br/> More about how to setup snippets.
