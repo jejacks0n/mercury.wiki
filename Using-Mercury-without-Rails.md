@@ -14,6 +14,11 @@ Include the mercury_loader.js file.  The loader will reload the page and enable 
 
     <script src="mercury_loader.js" type="text/javascript"></script>
 
+You must also ensure that you set the editable regions data type and class appropriately i.e.
+    <div class="mercury-region" data-type="editable">
+    /* Your editable content will be here... */
+    </div>
+
 See "options" hash. Paths for css and JavaScript for 'bundled' and 'development' differ. See "mercuryPackages" hash.
 
 ## Mercury Loader
