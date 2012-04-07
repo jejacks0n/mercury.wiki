@@ -1,4 +1,4 @@
-Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more technical aspects of Mercury.  [Check the readme](https://github.com/jejacks0n/mercury/blob/master/README.md) for basic details like installation instructions, basic project information, and details about the Rails integration.
+Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more technical aspects of Mercury.  [Check the readme](https://github.com/jejacks0n/mercury/blob/master/README.md) for basic details like installation instructions, basic project information, and details about the Rails integration.  Ask questions and get feedback using the [Mailing List](http://mercury-editor-user-mailing-list.17620.n6.nabble.com/).
 
 ## Pages ##
 
