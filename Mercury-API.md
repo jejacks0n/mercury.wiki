@@ -22,6 +22,9 @@ You can also bind to the top.document, and listen for `mercury:resize`, which wi
 <dt>ready</dt>
 <dd>This event is fired when Mercury has finished initializing the PageEditor.  This means that everything has been loaded and initialized.</dd>
 
+<dt>toggle:interface</dt>
+<dd>Enables or disables Mercury interface items.  This will also put your page into preview mode/toggle edit mode back on.</dd>
+
 <dt>focus:window</dt>
 <dd>Takes focus away from the iframe.  This is used primarily for things like modals windows.</dd>
 
