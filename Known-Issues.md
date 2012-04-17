@@ -9,6 +9,7 @@ Because of these considerable differences in how the browsers have implemented c
 - When indenting, if there isn't a tag in the content the blockquote is placed outside of the region (directly preceding it) and raises an exception.  The blockquote is removed by Mercury.  Add at least a br tag for indenting to function.
 - Creating a region makes double clicking in textareas fail.  No fix - Bug: https://bugzilla.mozilla.org/show_bug.cgi?id=490367
 - Pressing enter in non div regions (a contentEditable element that isn't a div) results in some odd behavior.  Using non div elements is discouraged, and pressing enter in them is disabled.  No fix.
+- If a table is at the beginning or end of a region, it's impossible to get the cursor out of the table and into the first position, or last position depending on if it's at the start or end of the region content.
 
 ## Webkit ##
 - When copying content all user defined styles are embedded into style attributes.  Mercury has a configuration for stripping these out, which is turned on by default.
