@@ -15,7 +15,7 @@ Include the mercury_loader.js file.  The loader will reload the page and enable 
     <script src="mercury_loader.js" type="text/javascript"></script>
 
 You must also ensure that you set the editable regions data type and class appropriately e.g.
-   `<div class="mercury-region" data-type="editable">
+   `<div data-mercury="full">
     /* Your editable content will be here... */
     </div>`
 
