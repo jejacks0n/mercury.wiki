@@ -25,7 +25,7 @@ That's it.  Now you have a button that will insert a predefined set of markup, a
       background-position: 0 -18px;
     }
 
-To change existing functionality you can follow a very similar pattern.  Let's say you want to insert an image instead of an HR tag when a user clicks the Insert HR button.  Because behaviors are used before the default actions defined in Mercury.Regions.Editable.actions you can override existing behavior, which you can check for all the default actions.
+To change existing functionality you can follow a very similar pattern.  Let's say you want to insert an image instead of an HR tag when a user clicks the Insert HR button.  Because behaviors are used before the default actions defined in Mercury.Regions.Full.actions you can override existing behavior, which you can check for all the default actions.
 
 Define a behavior in the configuration:
   
@@ -42,7 +42,7 @@ Modals and dialogs have the concept of a handler function.  An example of settin
 
 Note that the handler function is 'htmlEditor' in this example. If that method is found in `Mercury.modalHandlers` it'll be called while the modal, panel or whatever is being opened.  The alternative is for buttons in the toolbar.  In these cases the "name" of the button will be used.
 
-    insertLink: ['Link', 'Insert Link', { modal: '/mercury/modals/link.html', regions: ['editable', 'markupable'] }]
+    insertLink: ['Link', 'Insert Link', { modal: '/mercury/modals/link.html', regions: ['full', 'markdown'] }]
 
 In the above case, the handler function would be `insertLink`.
 
@@ -111,7 +111,7 @@ Alternatively, and perhaps more simply, in javascript just put the following aft
 
 ### Writing Plugins
 
-The project includes a simple plugin that will serialize the data for save as XML instead of JSON, or form data.  This is provided as a simple example of how you can start, and only uses coffeescript in it's examples.  You can check out the [example plugin source](https://github.com/jejacks0n/mercury/tree/master/vendor/assets/javascripts/mercury/plugins/save_as_xml) as a simple tutorial.
+The project includes a simple plugin that will serialize the data for save as XML instead of JSON, or form data.  This is provided as a simple example of how you can start, and only uses coffeescript in it's examples.  You can check out the [example plugin source](https://github.com/jejacks0n/mercury/tree/master/app/assets/javascripts/mercury/plugins/save_as_xml) as a simple tutorial.
 
 ### Using Plugins
 
