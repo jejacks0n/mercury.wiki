@@ -3,7 +3,6 @@ Mercury Editor tries not to include too many additional libraries, but there's s
 ### jQuery
 - [jQuery](http://jquery.com/) 1.7
 - [jQuery UI](http://jqueryui.com/) 1.8.13 (we only bundled a few things -- todo: which aspects?)
-- [jQuery.htmlClean](http://plugins.jquery.com/project/htmlClean) 1.2.3 (for sanitizing content on pastes etc.)
 
 ### Other
 - [LiquidMetal](https://github.com/rmm5t/liquidmetal) 0.1 (for filtering snippet lists)
