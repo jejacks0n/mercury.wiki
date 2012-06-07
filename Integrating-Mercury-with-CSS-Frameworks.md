@@ -2,7 +2,7 @@ Mercury comes with its own set of CSS styles for its various elements, such as t
 
 Mercury tries to avoid using global styles as much as possible. Its form styles in particular are namespaced under the 'mercury-form' CSS class and all of the built-in forms, such as those in the Media and Link modals, are assigned this class. If you create custom Mercury modals or panels, you will need to assign the 'mercury-form' class to your forms to ensure that they are styled the same as the built-in forms.
 
-It is a Mercury design decision to not force the use of any one particular CSS framework, such as Bootstrap. Not everyone uses the same frameworks and by keeping Mercury as self contained as possible, the ability to use any framework you choose is possible with a little extra work on your part. Since CSS frameworks are often closely tied to a specific HTML structure, you typcially cannot just plug an external CSS framework into Mercury and have everything working out of the box. Some extra work will need to be done.
+It is a Mercury design decision to not force the use of any one particular CSS framework, such as Bootstrap. Not everyone uses the same frameworks and by keeping Mercury as self contained as possible, and the ability to use any framework you choose is possible with a little extra work on your part. Since CSS frameworks are often closely tied to a specific HTML structure, you typcially cannot just plug an external CSS framework into Mercury and have everything working out of the box. Some extra work will need to be done.
 
 ## Twitter Bootstrap Integration
 
@@ -10,7 +10,7 @@ Twitter has been kind enough to open source a great CSS framework called [Bootst
 
 To integrate Bootstrap into Mercury, you must first ensure that the necessary Bootstrap CSS and JavaScript files are included within the same view as the Mercury editor.
 
-(TODO: Elaborate on how to install Bootstrap alongside Mercury)
+To get the the twitter bootstrap css into Mercury (and you're using rails) just drop in a require at the top of the mercury.css file that you can optionally get when you run the `mercury:install` Rails generator.
 
 Once Bootstrap is installed, you'll notice that the display of the built-in modals included with Mercury, including the Media, Link, and Table modals, are broken. This is because Bootstrap defines global form styles, which collide with Mercury's form styles. Mercury and Bootstrap both require a specific HTML structure in order to utilize their CSS styles and, unfortunately, the two structures are drastically different. This means you will have to rewrite the built-in Mercury modals to conform to the Bootstrap HTML structure. Fortunately, this is fairly straight forward, especially if you're using Rails. 
 
