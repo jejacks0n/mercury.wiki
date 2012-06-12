@@ -13,4 +13,4 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 - [[Using Mercury without Rails]]<br/>Not using Rails?  Mercury can be used without Rails, and here's a good place to get started.
 - [[Localization & Translations]]<br/>Need internationalization?  Maybe internationalisation?  Read more about Mercury's localization features here.
 - [[Snippets]]<br/> More about how to setup snippets.
-- [[Integrating Mercury with CSS Frameworks]]<br/>Using Mercury in an application that already uses a CSS framework, such as Twitter Bootstrap? This article covers how to integrate your existing framework into Mercury's modals and panels.
+- [[Mercury & Twitter Bootstrap]]<br/>Using Mercury in an application that already uses a CSS framework, such as Twitter Bootstrap?
