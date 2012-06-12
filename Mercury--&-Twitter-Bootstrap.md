@@ -2,7 +2,7 @@ We understand the need to use existing markup within Mercury, so we've based som
 
 Since CSS frameworks are often closely tied to a specific HTML structure, you typcially can't plug an external CSS framework into Mercury and have everything working out of the box.  That's why we've chosen a specific, and well documented HTML structure for our built in modals and forms.
 
-We've taken the form and button aspects directly from the Twitter Bootstrap project, so if you follow the guidelines provided in their documentation you should be up and running pretty quickly.  For instance, you can use the [simple_form gem](https://github.com/plataformatec/simple_form) and [install it properly](https://github.com/plataformatec/simple_form/wiki/Twitter-Bootstrap-v2-and-simple_form-v2), or check out the [formtastic-bootstrap gem](https://github.com/mjbellantoni/formtastic-bootstrap).
+We've taken the form and button aspects directly from the Twitter Bootstrap project, so if you follow the  [form guidelines provided in their documentation](http://twitter.github.com/bootstrap/base-css.html#forms) you should be up and running pretty quickly.  For instance, you can use the [simple_form gem](https://github.com/plataformatec/simple_form) and [install it properly](https://github.com/plataformatec/simple_form/wiki/Twitter-Bootstrap-v2-and-simple_form-v2), or check out the [formtastic-bootstrap gem](https://github.com/mjbellantoni/formtastic-bootstrap).
 
 ## Adding the Full Bootstrap CSS / Using Other CSS Frameworks
 
