@@ -13,12 +13,11 @@ Because of these considerable differences in how the browsers have implemented c
 
 ## Webkit ##
 - When copying content all user defined styles are embedded into style attributes.  Mercury has a configuration for stripping these out, which is turned on by default.
-- Drag and drop is weirdly implemented.  Work around this by pressing shift while dropping an image from your desktop for uploading.
-- When there's only non editable elements within a region you can't get cursor placement.  We try to work around this by putting a null string at the end of the region.
+- When there's only non editable elements within a region you can't get cursor placement.  We try to work around this by putting a null string at the end of the region (you may see this -- the region grows, but when saved or previewed the null character isn't included).
 
 ## Chrome ##
 
 
 ## Safari ##
 - When calling focus on a region the entire contents of the region are selected.  We've worked around this, but there are times when focus isn't fully given back to the region, and a manual click is required.
-- File uploading doesn't work because safari hasn't yet implemented the FileReader.  Read [this issue](https://github.com/jejacks0n/mercury/issues/37) for more detailed information about why.
+- File uploading doesn't work in safari 5, but does work in safari 5.1.5 (safari 5 hadn't implemented FileReader)
