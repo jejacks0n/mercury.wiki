@@ -14,3 +14,4 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 - [[Localization & Translations]]<br/>Need internationalization?  Maybe internationalisation?  Read more about Mercury's localization features here.
 - [[Snippets]]<br/> More about how to setup snippets.
 - [[Mercury & Twitter Bootstrap]]<br/>Using Mercury in an application that already uses a CSS framework, such as Twitter Bootstrap?
+- [[OSS projects using Mercury]]<br/>A list of open source projects that use mercury.
