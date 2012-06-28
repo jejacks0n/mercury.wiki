@@ -1,1 +1,1 @@
-[CMSimple](http://github.com/modeset/cmsimple) A light weight yet full featured Rails engine built using the Mercury Editor. A good example of how to extend Mercury via composition and also implement Snippets in Rails.
+- [CMSimple](http://github.com/modeset/cmsimple) A light weight yet full featured Rails engine built using the Mercury Editor. A good example of how to extend Mercury via composition and also implement Snippets in Rails.
