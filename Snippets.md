@@ -28,7 +28,7 @@ You can parse with Nokogiri or you can choose to do it the easy way with Javascr
 ``` javascript ```
 jQuery(window).bind('mercury:ready', function() {
         Mercury.Snippet.load({
-          snippet_1: {name: 'example', options: {'options[favorite_beer]': "Bells Hopslam", 'options[first_name]': "Jeremy"}}
+          snippet_1: {name: 'example', options: {'favorite_beer': "Bells Hopslam", 'first_name': "Jeremy"}}
         });
 });
 ```
