@@ -52,3 +52,6 @@ Upon entering and submitting options for a snippet, a third Ajax request is made
 
 For an example of this check [this view](https://github.com/jejacks0n/mercury/blob/master/app/views/mercury/snippets/example/preview.html.erb)
 
+### Example Implementation ###
+
+The [cmsimple project](https://github.com/modeset/cmsimple#snippets) has an implementation of snippets using [cells](https://github.com/apotonick/cells) and may provide insight to how to create your own implementation.
