@@ -3,7 +3,7 @@ Welcome to the Mercury Editor wiki!  This wiki covers off on some of the more te
 ## Pages ##
 
 - [[Server Specification]]<br/> Saving, Image uploading, Snippets. The server specification, for you enterprising developers interested in integrating Mercury with your preferred server technology.
-- [[Known Issues]]<br/>Each browser vender has it's quirks, here's a breakdown of the more impactful issues, and what you can do to help mitigate them.
+- [[Known Issues]]<br/>Each browser vendor has it's quirks, here's a breakdown of the more impactful issues, and what you can do to help mitigate them.
 - [[Mercury API]]<br/>If you're interested in writing a plugin, or if you're just curious to know more about how Mercury's architected, the API covers events and other useful tidbits.
 - [[Extending Mercury]]<br/>Want to add your own toolbar buttons and behaviors?  Want to change existing functionality, or add your own custom region type?
 - [[Testing with Cucumber]]<br/>A quick intro for how to use Cucumber to test Mercury (with a scoping step for the content frame).
