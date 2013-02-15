@@ -14,9 +14,9 @@ Include the mercury_loader.js file.  The loader will reload the page and enable 
 
     <script src="mercury_loader.js" type="text/javascript"></script>
 
-Then you can create editable regions within your markup by using the `data-mercury` attribute.  There's more documentation about the region types in the [README](https://github.com/jejacks0n/mercury/blob/master/README.md)
+Then you can create editable regions within your markup by using the `data-mercury` attribute.  There's more documentation about the region types in the [README](https://github.com/jejacks0n/mercury/blob/master/README.md) Make sure you have an id for all regions.
 
-    <div data-mercury="full">
+    <div data-mercury="full" id="uniqueID">
     /* Your editable content will be here... */
     </div>
 
