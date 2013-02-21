@@ -1,5 +1,11 @@
 This page explains the different ways that you can customize Mercury for your specific needs.  One of the easiest ways is to add your own toolbar buttons to expose additional functionality, which you can do directly from the configuration.
 
+## Building Mercury (updating css and javascript etc)
+
+There is a rake task that will compile the coffeescript into javascript assets -- this requires you to setup ruby and various gems to get the dev environment working.
+
+You can setup the project like you would any ruby project (or just run from the git clone) and run rake mercury:build.  You can use rake -T to get a list of all of the tasks.. the build tasks are all namespaced under mercury, so mercury:build:javascripts, mercury:build:stylesheets, etc.. but the mercury:build task runs all of them.
+
 ## Adding Actions (Buttons and Behaviors)
 Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the toolbar configuration (inside the MercurySetup.config.toolbars.editable):
 
