@@ -6,6 +6,8 @@ There is a rake task that will compile the coffeescript into javascript assets -
 
 You can setup the project like you would any ruby project (or just run from the git clone) and run rake mercury:build.  You can use rake -T to get a list of all of the tasks.. the build tasks are all namespaced under mercury, so mercury:build:javascripts, mercury:build:stylesheets, etc.. but the mercury:build task runs all of them.
 
+This will update the files in the distro directory.
+
 ## Adding Actions (Buttons and Behaviors)
 Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the toolbar configuration (inside the MercurySetup.config.toolbars.editable):
 
