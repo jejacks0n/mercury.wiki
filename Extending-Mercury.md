@@ -9,7 +9,7 @@ You can setup the project like you would any ruby project (or just run from the 
 This will update the files in the distro directory.
 
 ## Adding Actions (Buttons and Behaviors)
-Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the toolbar configuration (inside the MercurySetup.config.toolbars.editable):
+Let's say you want to provide some basic markup, like a title, paragraph tag, and a styled link.  You can add a new button to the toolbar configuration (inside the mercury.js @ MercurySetup.config.toolbars.editable):
 
     titleAndContent: ['Simple Markup', 'Inserts a title, paragraph tag, and a button']
 
