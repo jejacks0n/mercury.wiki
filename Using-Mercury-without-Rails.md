@@ -36,4 +36,4 @@ You can also provide additional options to Mercury in this way.  For instance to
 
     <script src="/mercury/javascripts/mercury_loader.js?pack=all&visible=false" type="text/javascript"></script>
 
-Or if you feel it's easier, you can modify your `mercury_loader.js` file to make whatever modifications you want.  The rest of the documentation provided in the [README](https://github.com/jejacks0n/mercury/blob/master/README.md), and on the wiki will likely apply.
+Or if you feel it's easier, you can modify your `mercury_loader.js` file to make whatever modifications you want.  The rest of the documentation provided in the [README](https://github.com/jejacks0n/mercury/blob/master/README.md), and on the wiki will likely apply.### ### ### 
